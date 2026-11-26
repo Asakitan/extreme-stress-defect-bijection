@@ -1,6 +1,6 @@
 # 极端对角差的缺额双射
 
-**署名：** Chain.Ren · 独立研究 · [proof-v1.0.0](https://github.com/Asakitan/extreme-stress-defect-bijection/releases/tag/proof-v1.0.0) · 2026-11-27（Australia/Sydney）
+**署名：** Chain.Ren · 独立研究 · [proof-v1.0.1](https://github.com/Asakitan/extreme-stress-defect-bijection/releases/tag/proof-v1.0.1) · 2026-11-27（Australia/Sydney）
 
 OpenAI Codex 实质参与推导、写作及复核。
 
